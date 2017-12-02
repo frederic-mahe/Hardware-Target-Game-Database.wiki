@@ -54,3 +54,4 @@ The script will recreate the subfolder in the pack and place again the files wit
 # remove some files in a sub-folder
 build_pack.py -i subfolder/ -d EverDrive\ N8\ \&\ PowerPak\ SMDB.txt -o .
 ```
+The files that were not supposed to be removed will be replaced in the pack.
