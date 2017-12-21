@@ -2,6 +2,8 @@ Welcome to the EverDrive-Packs-Lists-Database wiki!
 
 ## guidelines and suggestions for pack builders
 
+(warning: command lines below use the Unix/Linux notation, not Windows')
+
 Builders willing to maintain up-to-date one or several packs will have to deal with five atomic modifications to the file organization:
 - add a file,
 - replace a file,
