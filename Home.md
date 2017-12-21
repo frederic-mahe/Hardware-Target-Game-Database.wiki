@@ -23,7 +23,7 @@ build_pack.py -i new_files/ -d EverDrive\ N8\ \&\ PowerPak\ SMDB.txt -o .
 # ├── new_file1
 # └── new_file2
 ```
-The new files will be added without altering the rest of the pack. Note that the `--missing` option is not informative when adding new files (it reports that most files are missing).
+The new files will be added without altering the rest of the pack. Note that the `-m` (or `--missing`) option is not informative when adding new files (it reports that most files are missing).
 
 
 **replace** a file (same name, different file). Place the file to rename in a folder, call the `build_pack.py` script using that folder as source and the pack folder as destination. The script will overwrite the older file in the pack. Of course, a bunch of files can be replaced at once:
