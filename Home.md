@@ -4,6 +4,8 @@ Welcome to the EverDrive-Packs-Lists-Database wiki!
 
 (warning: command lines below use the Unix/Linux notation, not Windows')
 
+**auditing** to check what is missing or extra in a ROM pack, the simplest way is to call `parse_pack.py` onto the pack to produce a text file, and then to compare that text file with the corresponding `SMDB` file. Comparing two text files is a very basic operation that can be performed by many tools, starting with the `diff` command on Unix/Linux and the diff-like graphical tools on Windows. 
+
 Builders willing to maintain up-to-date one or several packs will have to deal with five atomic modifications to the file organization:
 - add a file,
 - replace a file,
