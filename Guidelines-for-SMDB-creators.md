@@ -1,7 +1,8 @@
 ## what should go in a SMDB?
 
 - all games that can run on real hardware,
-- all games modified so they can run on real hardware through cartridge emulators or optical disk emulators,  
+- all games modified so they can run on real hardware through cartridge emulators or optical disk emulators,
+- no games from active indie studios, except public demos and open-source games
 
 ## how to name entries?
 
