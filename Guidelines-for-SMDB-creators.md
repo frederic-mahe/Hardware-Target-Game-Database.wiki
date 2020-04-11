@@ -6,6 +6,7 @@
 
 ## how to name entries?
 
+- dates should be in YYYY-MM-DD format
 - Translations: Translated name - original language name (region) T+Eng version author date
 - Hacks: Hack name ('source name if not obvious' hack) version author date
 - Unlicensed: Name (Unl)
