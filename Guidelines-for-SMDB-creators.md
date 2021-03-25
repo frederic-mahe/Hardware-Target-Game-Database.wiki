@@ -13,3 +13,7 @@
 - Prototype: Name (Proto)
 
 File extension should indicate on what system the game was used. For example `.md` for MegaDrive.
+
+## where to place entries?
+
+Outside of Game Series Collections, there should be only one entry for a specific checksum. To learn what that means for regional entries (World, USA, Japan, Europe, etc.), please check [this discussion](https://github.com/frederic-mahe/Hardware-Target-Game-Database/issues/606#issue-841034657).
